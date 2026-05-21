@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Project-specific
+checkpoints/*
+!checkpoints/.gitkeep
+wandb/
+runs/
+data/                # downloaded datasets
+*.pt
+*.bin
+
+# Notebooks
+.ipynb_checkpoints/
